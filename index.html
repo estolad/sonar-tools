@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sonar Tools for Cakewalk Sonar. Download the Windows installer, verify its checksum, and learn how Strum and AI Assist work.">
+  <title>Sonar Tools for Cakewalk Sonar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="release.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="context">For Cakewalk Sonar</p>
+      <h1>Sonar Tools</h1>
+      <p class="intro">Shape MIDI chords with Strum and keep your tools together in one hub.</p>
+      <div class="downloads" aria-label="Downloads">
+        <a class="primary" id="installer" href="https://github.com/estolad/sonar-tools/releases">Windows downloads</a>
+        <a id="checksum" href="#verify">SHA-256 checksums</a>
+        <a href="LICENSE.txt">License</a>
+      </div>
+      <p id="release-status" class="muted" aria-live="polite">Windows 64-bit · Free for personal and commercial use</p>
+    </header>
+
+    <section aria-labelledby="strum">
+      <h2 id="strum">Strum</h2>
+      <p>Roll selected MIDI chords and shape when notes start and end. Preview the changes in Strum and watch them in Sonar’s Piano Roll. Apply keeps the result as editable MIDI notes with a Sonar Undo step.</p>
+      <figure>
+        <img src="images/strum-panel.webp" alt="Strum panel with staggered orange MIDI notes and attack and release controls" width="1150" height="630">
+        <figcaption>Preview the note starts and ends while you adjust the strum.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/piano-roll.webp" alt="Sonar Piano Roll showing the staggered starts and ends of a sequence of MIDI chords" width="1510" height="295" loading="lazy">
+        <figcaption>Continue editing the same notes in Sonar’s Piano Roll.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="setup">
+      <h2 id="setup">Connect to Sonar</h2>
+      <ol>
+        <li>Run the Windows installer and open Cakewalk Sonar.</li>
+        <li>In Sonar, open <strong>Views → AI Assist</strong> and enable the local MCP server. The hub can also turn it on at Windows sign-in when Sonar is closed, if you enable that startup option.</li>
+        <li>Select some MIDI notes and run <strong>Open Strum Panel</strong> from Sonar’s CakeScript list. The hub opens Strum in a tab.</li>
+      </ol>
+      <p>MCP is the local connection the tools use to read and edit your project. The hub and Strum work without AI. The optional <strong>AI Assist</strong> tool is an alternative to Sonar’s built-in AI Assist panel and runs a language model locally.</p>
+    </section>
+
+    <section id="verify" aria-labelledby="verify-title">
+      <h2 id="verify-title">Verify the installer</h2>
+      <p>Download the installer and <code>SHA256SUMS.txt</code> from the same <a href="https://github.com/estolad/sonar-tools/releases">GitHub release</a>. Open PowerShell in that folder and replace <code>VERSION</code> with the version in the file name.</p>
+      <pre><code>Get-FileHash .\SonarTools-Setup-VERSION.exe -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt</code></pre>
+      <p>Compare the two hashes before running the installer. A checksum verifies that your download matches the published file. The unsigned installer may show a Windows SmartScreen warning.</p>
+    </section>
+    <footer>By <a href="https://github.com/estolad">estolad</a> · Independent tools for Cakewalk Sonar</footer>
+  </main>
+</body>
+</html>

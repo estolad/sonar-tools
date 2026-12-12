@@ -1,0 +1,25 @@
+Sonar Tools Software License
+
+Copyright 2026 estolad. All rights reserved except as granted below.
+
+You may download, install, and run this release of Sonar Tools free of
+charge for personal and commercial work, including paid music production
+and client projects. You may make copies for your own installation and
+backup. You may share links to the official download.
+
+You may not rehost, mirror, sell, bundle, or otherwise redistribute copies
+of the installer or the Sonar Tools software, including modified copies,
+without prior written permission from the copyright holder. This restriction
+does not apply to music, MIDI, or project files you create with Sonar Tools.
+
+Third-party components are subject to their own license terms, supplied with
+the software. Nothing in this license limits rights under those terms or
+rights that applicable law does not allow you to waive.
+
+This license applies to the release it accompanies. The copyright holder may
+offer later releases under different terms. Those terms do not change the
+permissions already granted for this release.
+
+To the extent permitted by applicable law, the software is provided as is,
+without warranties. The copyright holder is not liable for damages arising
+from use of the software to the extent applicable law allows.

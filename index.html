@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sonar Tools for Cakewalk Sonar. Download the Windows installer, verify its checksum, and learn how Strum and AI Assist work.">
+  <meta name="description" content="Free Windows tools for Cakewalk Sonar. Strum rolls MIDI chords with a live preview. AI Assist asks a language model on your own PC to work on your project.">
   <title>Sonar Tools for Cakewalk Sonar</title>
   <link rel="stylesheet" href="style.css">
   <script src="release.js" defer></script>
@@ -13,36 +13,55 @@
     <header>
       <p class="context">For Cakewalk Sonar</p>
       <h1>Sonar Tools</h1>
-      <p class="intro">Shape MIDI chords with Strum and keep your tools together in one hub.</p>
+      <p class="intro">Two free tools that work on your open Sonar project. <strong>Strum</strong> rolls MIDI chords. <strong>AI Assist</strong> lets you ask a language model on your own PC for help.</p>
       <div class="downloads" aria-label="Downloads">
         <a class="primary" id="installer" href="https://github.com/estolad/sonar-tools/releases">Windows downloads</a>
         <a id="checksum" href="#verify">SHA-256 checksums</a>
         <a href="LICENSE.txt">License</a>
       </div>
       <p id="release-status" class="muted" aria-live="polite">Windows 64-bit · Free for personal and commercial use</p>
+      <figure>
+        <img src="images/hub.webp" alt="The Sonar Tools window with a tab and a card for Strum and for AI Assist" width="1268" height="589">
+        <figcaption>Both tools open in tabs of one window. You can also undock them into their own windows.</figcaption>
+      </figure>
     </header>
 
     <section aria-labelledby="strum">
       <h2 id="strum">Strum</h2>
       <p>Roll selected MIDI chords and shape when notes start and end. Preview the changes in Strum and watch them in Sonar’s Piano Roll. Apply keeps the result as editable MIDI notes with a Sonar Undo step.</p>
       <figure>
-        <img src="images/strum-panel.webp" alt="Strum panel with staggered orange MIDI notes and attack and release controls" width="1150" height="630">
+        <img src="images/strum-panel.webp" alt="Strum panel with staggered orange MIDI notes and attack and release controls" width="1150" height="584" loading="lazy">
         <figcaption>Preview the note starts and ends while you adjust the strum.</figcaption>
       </figure>
       <figure>
-        <img src="images/piano-roll.webp" alt="Sonar Piano Roll showing the staggered starts and ends of a sequence of MIDI chords" width="1510" height="295" loading="lazy">
+        <img src="images/piano-roll.webp" alt="Sonar Piano Roll showing the staggered starts and ends of a sequence of MIDI chords" width="1510" height="232" loading="lazy">
         <figcaption>Continue editing the same notes in Sonar’s Piano Roll.</figcaption>
       </figure>
+    </section>
+
+    <section aria-labelledby="assist">
+      <h2 id="assist">AI Assist</h2>
+      <p>Ask questions about the open project or have the model edit it for you. This is a window of its own that you can use instead of the AI Assist panel built into Sonar.</p>
+      <ul>
+        <li><strong>It runs on your PC.</strong> AI Assist uses the local model that comes with Sonar, or another GGUF model you choose. Your chats are saved on your PC.</li>
+        <li><strong>You approve the edits.</strong> Reading the project happens straight away. Before an edit or a script runs, AI Assist shows it and waits for <strong>Allow</strong> or <strong>Decline</strong>. You can also allow all edits for the rest of a chat.</li>
+        <li><strong>You can free the memory.</strong> The model can use about 11 GB with its full context. <strong>Deactivate</strong> unloads it and keeps your chats.</li>
+      </ul>
+      <p>AI Assist runs on the files Sonar installs for its own AI Assist, so set that up in Sonar first (<strong>Views → AI Assist</strong>). Strum and the hub work without it.</p>
+    </section>
+
+    <section aria-labelledby="ai">
+      <h2 id="ai">What uses AI</h2>
+      <p>Only AI Assist does. Strum and the hub contain no AI: Strum calculates note timing from the settings you choose. All of the tools reach your project through Sonar’s MCP server, a local connection on your PC that Sonar keeps with its AI settings. Strum doesn’t need a language model to be installed or running.</p>
     </section>
 
     <section aria-labelledby="setup">
       <h2 id="setup">Connect to Sonar</h2>
       <ol>
         <li>Run the Windows installer and open Cakewalk Sonar.</li>
-        <li>In Sonar, open <strong>Views → AI Assist</strong> and enable the local MCP server. The hub can also turn it on at Windows sign-in when Sonar is closed, if you enable that startup option.</li>
-        <li>Select some MIDI notes and run <strong>Open Strum Panel</strong> from Sonar’s CakeScript list. The hub opens Strum in a tab.</li>
+        <li>In Sonar, open <strong>Views → AI Assist</strong> and turn on the MCP server. To have it turned on for you each time you sign in to Windows, select <strong>Turn on Sonar’s MCP server when Windows starts</strong> in the hub. That option is off by default.</li>
+        <li>Select some MIDI notes and run <strong>Open Strum Panel</strong> from Sonar’s CakeScript list. The hub opens Strum in a tab. <strong>Open AI Assist</strong> in the same list opens AI Assist.</li>
       </ol>
-      <p>MCP is the local connection the tools use to read and edit your project. The hub and Strum work without AI. The optional <strong>AI Assist</strong> tool is an alternative to Sonar’s built-in AI Assist panel and runs a language model locally.</p>
     </section>
 
     <section id="verify" aria-labelledby="verify-title">
@@ -53,8 +72,8 @@ Get-Content .\SHA256SUMS.txt</code></pre>
       <p>Compare the two hashes before running the installer. A checksum verifies that your download matches the published file. The unsigned installer may show a Windows SmartScreen warning.</p>
     </section>
     <footer>
-      <a href="https://github.com/estolad/sonar-tools/issues">Report a bug or issue</a>
-      <p>By <a href="https://github.com/estolad">estolad</a> · Independent tools for Cakewalk Sonar</p>
+      <a href="https://github.com/estolad/sonar-tools/issues">Report a bug</a>
+      <p>By <a href="https://github.com/estolad">estolad</a> · Independent tools, not made or endorsed by Cakewalk</p>
     </footer>
   </main>
 </body>

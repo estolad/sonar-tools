@@ -23,6 +23,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .primary { background: var(--accent); color: #23160d; font-weight: 700; padding: .65rem 1rem; border-radius: .4rem; text-decoration: none; }
 .primary:hover { background: #ffd0a9; }
 .muted, figcaption, footer { color: var(--muted); font-size: .92rem; }
+ul, ol { padding-left: 1.4rem; }
 section, footer { border-top: 1px solid var(--border); padding: 2.25rem 0; }
 li + li { margin-top: .65rem; }
 figure { margin: 1.5rem 0 0; }

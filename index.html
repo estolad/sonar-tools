@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Free Windows tools for Cakewalk Sonar. Strum rolls MIDI chords with a live preview. AI Assist asks a language model on your own PC to work on your project.">
+  <meta name="description" content="Free Windows tools for Cakewalk Sonar. Strum rolls MIDI chords with a live preview. It also runs Sonar’s own AI Assist in a window outside Sonar.">
   <title>Sonar Tools for Cakewalk Sonar</title>
   <link rel="stylesheet" href="style.css">
   <script src="release.js" defer></script>
@@ -13,7 +13,7 @@
     <header>
       <p class="context">For Cakewalk Sonar</p>
       <h1>Sonar Tools</h1>
-      <p class="intro">Two free tools that work on your open Sonar project. <strong>Strum</strong> rolls MIDI chords. <strong>AI Assist</strong> lets you ask a language model on your own PC for help.</p>
+      <p class="intro"><strong>Strum</strong> rolls the MIDI chords in your open Sonar project. <strong>AI Assist</strong> is Sonar’s own AI Assist, in a window outside Sonar. Both are free.</p>
       <div class="downloads" aria-label="Downloads">
         <a class="primary" id="installer" href="https://github.com/estolad/sonar-tools/releases">Windows downloads</a>
         <a id="checksum" href="#verify">SHA-256 checksums</a>
@@ -41,13 +41,13 @@
 
     <section aria-labelledby="assist">
       <h2 id="assist">AI Assist</h2>
-      <p>Ask questions about the open project or have the model edit it for you. This is a window of its own that you can use instead of the AI Assist panel built into Sonar.</p>
+      <p>This is not a new assistant. It is the AI Assist you know from Sonar’s panel, in a window that runs outside Sonar and connects through Sonar’s MCP server. The language model, the software that runs it and the tools that work on your project all come with Sonar. Sonar Tools adds the window around them.</p>
       <ul>
-        <li><strong>It runs on your PC.</strong> AI Assist uses the local model that comes with Sonar, or another GGUF model you choose. Your chats are saved on your PC.</li>
+        <li><strong>It runs on your PC.</strong> It uses the local model that comes with Sonar. You can also choose another GGUF model. Your chats are saved on your PC.</li>
         <li><strong>You approve the edits.</strong> Reading the project happens straight away. Before an edit or a script runs, AI Assist shows it and waits for <strong>Allow</strong> or <strong>Decline</strong>. You can also allow all edits for the rest of a chat.</li>
         <li><strong>You can free the memory.</strong> The model can use about 11 GB with its full context. <strong>Deactivate</strong> unloads it and keeps your chats.</li>
       </ul>
-      <p>AI Assist runs on the files Sonar installs for its own AI Assist, so set that up in Sonar first (<strong>Views → AI Assist</strong>). Strum and the hub work without it.</p>
+      <p>Because it uses Sonar’s AI Assist, set that up in Sonar first (<strong>Views → AI Assist</strong>). Strum and the hub work without it.</p>
     </section>
 
     <section aria-labelledby="ai">
